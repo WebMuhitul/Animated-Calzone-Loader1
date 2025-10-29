@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>D.P. Dough Loading</title>
+<style>
+  /* ===============================
+     D.P. Dough Loading Animation
+     Brand Colors:
+     Red: #D5252A | Black: #000000 | White: #FFFFFF
+     =============================== */
+  html, body {
+    margin-top: -100px;
+    padding: 0;
+    height: 100%;
+    background: #fff;
+    overflow: hidden;
+  }
+
+  .loader {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background: #fff;
+  }
+
+  .car {
+    position: absolute;
+    bottom: 10%;
+    width: 180px;
+    animation: drive 10s linear infinite;
+  }
+
+  @keyframes drive {
+    0% {
+      left: -200px;
+      transform: scaleX(1);
+    }
+    49.999% {
+      left: 100vw;
+      transform: scaleX(1);
+    }
+    50% {
+      left: 100vw;
+      transform: scaleX(-1);
+    }
+    99.999% {
+      left: -200px;
+      transform: scaleX(-1);
+    }
+    100% {
+      left: -200px;
+      transform: scaleX(1);
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="loader">
+    <!-- Replace the link below with your real image URL -->
+    <img style="width:500px; height:400px;" src="https://i.postimg.cc/yN4VHw8v/Gemini-Generated-Image-7arohu7arohu7aro-removebg-preview.png" 
+         alt="D.P. Dough Delivery Car" class="car" />
+  </div>
+</body>
+</html>
